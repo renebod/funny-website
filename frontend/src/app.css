@@ -1,0 +1,54 @@
+:root {
+  --bg: #fff7ea;
+  --ink: #2a1f1a;
+  --ink-soft: #5a4a42;
+  --pink: #ff6fb1;
+  --yellow: #ffd86b;
+  --mint: #7ee6c8;
+  --sky: #8fd3ff;
+  --plum: #6b4eff;
+  --cream: #fffdf8;
+  --card: rgba(255, 253, 248, 0.78);
+  --shadow: 0 10px 30px rgba(42, 31, 26, 0.12);
+  --radius: 22px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Nunito', system-ui, -apple-system, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  overflow-x: hidden;
+  line-height: 1.5;
+}
+
+img, svg {
+  display: block;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+#app {
+  min-height: 100vh;
+}
